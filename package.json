@@ -1,0 +1,9 @@
+{
+  "name": "crispsync",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Crisp Sync — multi-tenant legal audio/video transcription + sync SaaS platform",
+  "devDependencies": {
+    "playwright": "^1.60.0"
+  }
+}
